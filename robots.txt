@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denjah.github.io/Ai-script-pricelist/sitemap.xml
